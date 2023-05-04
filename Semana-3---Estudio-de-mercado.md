@@ -41,5 +41,4 @@ Búsqueda en MilAnuncios
 
 
 ## Arquitectura de comunicaciones
-![comunication-arquitecture-design drawio](https://user-images.githubusercontent.com/72299953/221042566-db1cd559-2de4-44d1-a897-71519cd091cd.svg)
-
+![Diagramas varios-Arquitectura - Alto nivel drawio](https://user-images.githubusercontent.com/43583094/236302957-5198f253-5b86-476a-9adb-9168649cfa5f.png)
