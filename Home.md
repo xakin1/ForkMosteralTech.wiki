@@ -11,6 +11,8 @@ Este proyecto busca crear una aplicación de compraventa de objetos de segunda m
 El principal atractivo de esta herramienta sería el uso de blockchain, con esta tecnología se podrá registrar de manera inequívoca las transacciones realizadas en cada producto por los usuarios, aportando así un mayor grado de confianza al posible comprador.
 
 
+# Tareas
+Las tareas marcadas con prioridad 1 serán las que tengan  máxima prioridad, las tareas con prioridad 4 serán las que tengan menos prioridad
 
 | Tareas        | prioridad     | prioridad     | Asignada a    |
 | ------------- | ------------- | ------------- | ------------- |
