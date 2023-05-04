@@ -1,1 +1,1 @@
-Welcome to the ForkMosteralTech wiki!
+Este proyecto es un fork del proyecto MosteralTech, originalmente formado por Adrián Delfín Mella Castelo, Daniel Olañeta Fariña, Jacobo Fiaño Rodríguez, Xaquín Pérez Bermo. Ya que la carga de trabajo no era equitativa se decidió realizar la práctica en grupos separados, como consecuencia este nuevo proyecto solo estará conformado por Daniel Olañeta Fariña y Xaquín Pérez Bermo.
