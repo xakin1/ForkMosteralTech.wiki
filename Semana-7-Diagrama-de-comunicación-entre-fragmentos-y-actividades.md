@@ -1,7 +1,7 @@
 
 # Diagrama de comunicación entre fragmentos y actividades
 
-![Diagrama sin título-Página-2 drawio(5)](https://user-images.githubusercontent.com/43583094/233473158-0b521ea4-d403-4b6a-9460-97406d905264.png)
+![Diagramas varios-Interacción entre actividades drawio](https://user-images.githubusercontent.com/43583094/236303598-2a6f437b-2ba6-4f2c-aeee-a9dc760aad0e.png)
 
 Como podemos ver en el esquema tendremos 4 actividad: La de registrarse en la aplicación, la principal (la cual contendrá las principales pantallas de la aplicación), la del detalle de un producto y una que se cargará una vez que se haya seleccionado en el departamento correspondiente sobre el cual quieres realizar una compra. Ahora pasaremos a explicar detalladamente que llamadas hará cada una de estas actividades.
 
@@ -31,3 +31,6 @@ Cargará toda la información que se posee del producto (incluido las transaccio
 
 ## ShowXXXActivity
 Página similar al homeFragment, esta actividad cargará una actividad filtros (esta actividad dependerá del departamento escogido en homeFragment), En esta segunda actividad el usuario configurará unos filtros que se le pasarán de vuelta a la ShowXXXActivity .
+
+## ProfileActivity
+Es una pantalla muy similar a la del perfil que hay dentro de la main activity pero con menos datos, por ejemplo no podrás ver los detalles avanzados de otros usuarios
