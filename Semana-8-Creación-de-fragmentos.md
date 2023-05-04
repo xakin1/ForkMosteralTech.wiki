@@ -72,3 +72,14 @@ Fragmento encargado de mostrar una lista con los articulos favoritos del usuario
 El diagrama quedaría de la siguiente forma:
 
 ![Favorites drawio](https://user-images.githubusercontent.com/36851786/228935791-e2a8a0f6-4189-4137-91cb-7209d6fd0e72.png)
+
+# Product Detail
+En este fragmento perteneciente al mainActivity le permite al usuario subir un producto a la plataforma, la mayoría de los campos son simplemente texto aunque también incluimos la opción de poder añadir fotos (limitados a un máximo de 8 fotos por producto).
+
+![Addproduct](https://user-images.githubusercontent.com/43583094/236307401-231eb5cf-624d-4cf3-a124-04bc65e8e91a.png)
+
+# Product Detail
+En esta pantalla podremos acceder a la información de un producto (más imágenes, transacciones del producto y una forma de comprar el producto), también tiene un botón que te permite añadir el objeto a tu colección de favoritos. 
+
+![ProductDetail](https://user-images.githubusercontent.com/43583094/236306747-20430f17-a9b3-421d-8200-bad5ed7ca5f9.png)
+
