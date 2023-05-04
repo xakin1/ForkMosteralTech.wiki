@@ -1,7 +1,8 @@
 # LoginActivity
 Actividad relacionada con el login en la aplicación. Esta compuesta por diferentes campos de texto y un botón. Este botón detectara si tienes o no una cuenta y según esto te llevara a la actividad de registro o a la actividad del menú principal (Activity).
 
-![LoginScreen](https://user-images.githubusercontent.com/36851786/228916067-79f749f9-f256-4462-8aee-6a4d98841f6f.PNG)
+![Login](https://user-images.githubusercontent.com/43583094/236304859-708055ba-4084-408f-9bba-28c4d1c5cac6.png)
+
 
 El diagrama quedaría asi:
 
