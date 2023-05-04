@@ -48,6 +48,10 @@ Cada uno de estos productos que cargamos en esta “vista” es clickable. Al pu
 
 # ShowXXXActivity
 Es una actividad que cargará los productos del departamento seleccionado en la pantalla de home, su funcionamiento sería el mismo que el de este fragmento, bajo la salvedad de que solo tendremos un único filtro que, al pulsarlo, nos llevará a una nueva actividad. Esta actividad sería XXXFilter y tendremos distintos filtros dependiendo del departamento. Para salir de esta pantalla tienes dos formas, volviendo para atrás o dandole al botón de aplicar filtro. Al darle al botón de quitaremos de la backStack el ShowXXXActivity anterior y cargaremos uno nuevo pasandole los filtros que el usuario haya seleccionado
+
+![ShowXXX](https://user-images.githubusercontent.com/43583094/236304587-532712c2-3ab3-4a7d-a6c9-508b8bfbbdaf.png)
+
+
  # Profile
 Fragmento encargado de mostrar información básica del usuario así como de mostrar que transacciones hizo (comprar, vender, devolver …) así como los productos que tiene (productos que haya registrado el manualmente o adquirido a través de la página)
 
