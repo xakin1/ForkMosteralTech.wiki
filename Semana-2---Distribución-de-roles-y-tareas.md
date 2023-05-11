@@ -19,7 +19,7 @@ Las tareas marcadas con prioridad 1 serán las que tengan  máxima prioridad, la
 | Backend	| 1	| 05/05/2023 | Xaquín | [x] pendiente de futuros retoques
 | Creación esquema BBDD	| 1	| 05/05/2023 | Xaquín | [x] pendiente de futuros retoques
 | Crear metodos CRUD y DTOs	| 1	| 05/05/2023 | Xaquín | - [x] Con retoques
-| Metodo Registrarse y Log In contra base de datos	| 1	| 12/05/2023 | Daniel |
+| Metodo Registrarse y Log In contra base de datos	| 1	| 12/05/2023 | Daniel | [x]
 | Estilos pantallas	| 3	| 19/05/2023 | Daniel |
 | Rotación pantalla	| 4	| 25/05/2023 | Daniel |
 | Pantalla principal - Estilos en general	| 3	| 19/05/2023 | Daniel |
