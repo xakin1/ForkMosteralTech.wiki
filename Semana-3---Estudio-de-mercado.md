@@ -41,4 +41,4 @@ Búsqueda en MilAnuncios
 
 
 ## Arquitectura de comunicaciones
-![Diagramas varios-Arquitectura - Alto nivel drawio](https://user-images.githubusercontent.com/43583094/236302957-5198f253-5b86-476a-9adb-9168649cfa5f.png)
+![Diagramas varios-Interacción entre actividades drawio (1)](https://github.com/xakin1/ForkMosteralTech/assets/43583094/56e66e94-2d74-48a7-a0f7-04f44050cf9c)
