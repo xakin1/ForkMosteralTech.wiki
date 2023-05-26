@@ -16,7 +16,7 @@ Las tareas marcadas con prioridad 1 serán las que tengan  máxima prioridad, la
 
 | Tareas        | prioridad     | prioridad     | Asignada a    | Finalizada
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Backend	| 1	| 05/05/2023 | Xaquín | [x] pendiente de futuros retoques
+| Backend	| 1	| 05/05/2023 | Xaquín | [x] 
 | Creación esquema BBDD	| 1	| 05/05/2023 | Xaquín | [x] 
 | Crear metodos CRUD y DTOs	| 1	| 05/05/2023 | Xaquín | - [x]
 | Metodo Registrarse y Log In contra base de datos	| 1	| 12/05/2023 | Daniel | [x]
@@ -24,7 +24,7 @@ Las tareas marcadas con prioridad 1 serán las que tengan  máxima prioridad, la
 | Rotación pantalla	| 4	| 25/05/2023 | Daniel | [x]
 | Pantalla principal - Estilos en general	| 3	| 19/05/2023 | Daniel | [x]
 | Pantalla principal - Añadir llamadas a backend	| 2	| 12/05/2023 | Daniel y Xaquín | [x]
-| Pantalla añadir productos - Añadir funcionalidades	| 1	| 05/05/2023 | Daniel | - [x] pendiente de futuros retoques
+| Pantalla añadir productos - Añadir funcionalidades	| 1	| 05/05/2023 | Daniel | - [x] 
 | Pantalla Detalle de productos: Hacerla porque la que hay esta muy muy básica	| 1	| 05/05/2023 | Daniel | [x]
 | Pantalla Filtros: Falta llamada a Backend y cambiar filtro Casas (Ubicación)	| 2	| 12/05/2023 | Daniel y Xaquín | [x]
 | "Pantalla información usuario: mirar de mostrar las cuentas enlazadas,  cambiar el boton de logout (Cambiar según con que cuenta estes logueado ) y borrar cuenta"	| 3	| 19/05/2023 | Daniel | [x]
