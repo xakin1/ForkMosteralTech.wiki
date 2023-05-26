@@ -25,8 +25,7 @@ El diagrama quedaría asi:
 Principal actividad de la aplicación, será la encargada de cargar las principales vistas (fragmentos que después detallaremos) mediante un bottomNavigationView.
 
 
-![Diagrama sin título-Página-3 drawio(2)](https://user-images.githubusercontent.com/43583094/233475007-0f8a8b6e-035f-4b09-8cfb-d095c55a7110.png)
-
+![image](https://github.com/xakin1/ForkMosteralTech/assets/43583094/cc025a44-76be-464e-b8a2-358afa09a00b)
 
 
 En este componente podemos distinguir 4 botones: Home, Favorites, AddProduct, Profile. Cada uno de estos botones lanzará un proceso que provocará que el Frame_layout se reemplace por el fragmento que más nos interese en cada momento. A continuación pasaremos a explicar cada una de estas pantallas con más detenimiento. Antes de nada conviene decir que al pulsar cada uno de estos botones provocará que el fragmento previo se destruya, “impidiendo” volver al usuario a él.
