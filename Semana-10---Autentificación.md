@@ -8,4 +8,4 @@ Lo único que tenemos que destacar de esta forma de registro es que el token de 
 El token de Facebook al contrario que el de Google, se mantendrá el token hasta que el usuario expresamente cierre la sesión de facebook.
 
 ## Nativo
-Aún no esta implementado a falta de finalizar este apartado en el backend
+Registraremos contra firebase, pero también será necesario tenerlo guardado en nuestra propia base de datos
