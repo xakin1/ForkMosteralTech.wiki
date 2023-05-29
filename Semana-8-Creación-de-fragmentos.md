@@ -71,7 +71,7 @@ El diagrama quedaría de la siguiente forma:
 
 ![Favorites drawio](https://user-images.githubusercontent.com/36851786/228935791-e2a8a0f6-4189-4137-91cb-7209d6fd0e72.png)
 
-# Product Detail
+# Add Product
 En este fragmento perteneciente al mainActivity le permite al usuario subir un producto a la plataforma, la mayoría de los campos son simplemente texto aunque también incluimos la opción de poder añadir fotos (limitados a un máximo de 8 fotos por producto).
 
 ![Addproduct](https://user-images.githubusercontent.com/43583094/236307401-231eb5cf-624d-4cf3-a124-04bc65e8e91a.png)
